@@ -9,7 +9,8 @@ mkdir -p Week-01/screenshots
 mkdir -p ~/ros2_ws/src
 sudo apt update && sudo apt install -y tree
 tree ~/ros2_ws > Week-01/workspace_structure.txt
-tree ~/ros2_ws```
+tree ~/ros2_ws
+```
 ## Workspace Structure Screenshot
 ![Tree Output](screenshots/tree-output.png)
 
