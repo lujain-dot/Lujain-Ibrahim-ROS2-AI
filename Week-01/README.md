@@ -10,3 +10,13 @@ mkdir -p ~/ros2_ws/src
 sudo apt update && sudo apt install -y tree
 tree ~/ros2_ws > Week-01/workspace_structure.txt
 tree ~/ros2_ws
+## Workspace Structure Screenshot
+![Tree Output](screenshots/tree-output.png)
+
+## Self-Validation Checklist
+- [x] Public GitHub repository created (`Lujain-Ibrahim-ROS2-AI`)
+- [x] `Week-01/` folder structure matches course guidelines
+- [x] `workspace_structure.txt` generated from `tree ~/ros2_ws`
+- [x] `screenshots/tree-output.png` uploaded
+- [x] Documentation completed in `README.md` files
+- [x] No passwords, tokens, or sensitive information included
